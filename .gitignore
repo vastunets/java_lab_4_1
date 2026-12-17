@@ -1,0 +1,14 @@
+### Maven ###
+target/
+dependency-reduced-pom.xml
+
+### H2 local database files ###
+data/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+
+### macOS ###
+.DS_Store
